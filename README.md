@@ -17,6 +17,7 @@ class LuisFelipe:
         self.role        = "Python Developer & RPA Automation Engineer"
         self.company     = "DBC Company"
         self.location    = "Campo Grande, MS - Brazil"
+        self.website     = "https://luisforasteiro.com"
         self.education   = "B.Sc. in Computer Science"
         self.focus       = ["Back-office automation (RPA)", "Fintech & Bitcoin", "Web apps"]
         self.currently   = "Building portfolio trackers & rebalancing tools"
@@ -98,6 +99,7 @@ class LuisFelipe:
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-luisforasteiro.com-1F5FD6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luisforasteiro.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisfelipesilvabezerra/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/luis.forasteiro/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuisForasteiro)
